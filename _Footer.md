@@ -1,1 +1,1 @@
-www.quanpan302.com
+[quanpan302](http://www.quanpan302.com)
